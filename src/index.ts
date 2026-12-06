@@ -8,7 +8,7 @@ const app = new Hono<{ Bindings: Bindings }>();
 app.use(
   "/api/*",
   cors({
-    origin: "http://localhost:5173",
+    origin: ["http://localhost:5173", "https://cruisefinder-di7.pages.dev"],
   }),
 );
 
